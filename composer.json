@@ -1,0 +1,44 @@
+{
+  "name": "kladero/veratag-prestashop-module",
+  "description": "Synchronize vera[tag] disclosures and serve language-aware AI content disclosures in PrestaShop.",
+  "type": "prestashop-module",
+  "license": "AFL-3.0",
+  "keywords": [
+    "prestashop",
+    "module",
+    "veratag",
+    "kladero",
+    "disclosure",
+    "transparency",
+    "content-labeling"
+  ],
+  "homepage": "https://vera-tag.com",
+  "authors": [
+    {
+      "name": "Kladero GmbH",
+      "homepage": "https://kladero.com",
+      "role": "Developer"
+    }
+  ],
+  "support": {
+    "issues": "https://github.com/kladero/veratag-prestashop-module/issues",
+    "source": "https://github.com/kladero/veratag-prestashop-module"
+  },
+  "require": {
+    "php": ">=8.4.0 <8.5.0",
+    "ext-curl": "*",
+    "ext-json": "*",
+    "ext-mbstring": "*",
+    "ext-sodium": "*",
+    "composer/installers": "^2.2",
+    "prestashop/prestashop": "~9.2.0"
+  },
+  "autoload": {
+    "psr-4": {
+      "VeraTag\\PrestaShop\\": "src/php/"
+    }
+  },
+  "extra": {
+    "installer-name": "veratag"
+  }
+}

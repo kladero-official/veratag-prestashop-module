@@ -1,0 +1,33 @@
+/**
+ * Copyright since 2026 Kladero GmbH
+ *
+ * NOTICE OF LICENSE
+ *
+ * Licensed under the Academic Free License version 3.0
+ *
+ * This source file is subject to the Academic Free License version 3.0
+ * that is bundled with this package in the file LICENSE.
+ * It is also available through the world-wide-web at this URL:
+ * https://opensource.org/licenses/AFL-3.0
+ *
+ * @author    Kladero GmbH
+ * @copyright Since 2026 Kladero GmbH
+ * @license   https://opensource.org/licenses/AFL-3.0 Academic Free License version 3.0
+ */
+.veratag-synchronization-page {
+  display: grid;
+  gap: 20px;
+  min-width: 0;
+}
+
+.veratag-synchronization-page__sections {
+  display: grid;
+  gap: 16px;
+  min-width: 0;
+}
+
+.veratag-synchronization-page__loading {
+  display: flex;
+  justify-content: center;
+  padding: 48px 0;
+}

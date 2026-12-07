@@ -1,0 +1,68 @@
+{
+  "../../../assets/flags/flag-sprite.png": {
+    "file": "veratag-admin-ui-flag-sprite.png",
+    "src": "../../../assets/flags/flag-sprite.png"
+  },
+  "../../../assets/logos/veratag/vera-tag-mark.svg": {
+    "file": "veratag-admin-ui-vera-tag-mark.svg",
+    "src": "../../../assets/logos/veratag/vera-tag-mark.svg"
+  },
+  "../../../assets/poppins/pxiByp8kv8JHgFVrLEj6Z11lFc-K.woff2": {
+    "file": "veratag-admin-ui-pxiByp8kv8JHgFVrLEj6Z11lFc-K.woff2",
+    "src": "../../../assets/poppins/pxiByp8kv8JHgFVrLEj6Z11lFc-K.woff2"
+  },
+  "../../../assets/poppins/pxiByp8kv8JHgFVrLEj6Z1JlFc-K.woff2": {
+    "file": "veratag-admin-ui-pxiByp8kv8JHgFVrLEj6Z1JlFc-K.woff2",
+    "src": "../../../assets/poppins/pxiByp8kv8JHgFVrLEj6Z1JlFc-K.woff2"
+  },
+  "../../../assets/poppins/pxiByp8kv8JHgFVrLEj6Z1xlFQ.woff2": {
+    "file": "veratag-admin-ui-pxiByp8kv8JHgFVrLEj6Z1xlFQ.woff2",
+    "src": "../../../assets/poppins/pxiByp8kv8JHgFVrLEj6Z1xlFQ.woff2"
+  },
+  "../../../assets/poppins/pxiByp8kv8JHgFVrLGT9Z11lFc-K.woff2": {
+    "file": "veratag-admin-ui-pxiByp8kv8JHgFVrLGT9Z11lFc-K.woff2",
+    "src": "../../../assets/poppins/pxiByp8kv8JHgFVrLGT9Z11lFc-K.woff2"
+  },
+  "../../../assets/poppins/pxiByp8kv8JHgFVrLGT9Z1JlFc-K.woff2": {
+    "file": "veratag-admin-ui-pxiByp8kv8JHgFVrLGT9Z1JlFc-K.woff2",
+    "src": "../../../assets/poppins/pxiByp8kv8JHgFVrLGT9Z1JlFc-K.woff2"
+  },
+  "../../../assets/poppins/pxiByp8kv8JHgFVrLGT9Z1xlFQ.woff2": {
+    "file": "veratag-admin-ui-pxiByp8kv8JHgFVrLGT9Z1xlFQ.woff2",
+    "src": "../../../assets/poppins/pxiByp8kv8JHgFVrLGT9Z1xlFQ.woff2"
+  },
+  "../../../assets/poppins/pxiEyp8kv8JHgFVrJJbecmNE.woff2": {
+    "file": "veratag-admin-ui-pxiEyp8kv8JHgFVrJJbecmNE.woff2",
+    "src": "../../../assets/poppins/pxiEyp8kv8JHgFVrJJbecmNE.woff2"
+  },
+  "../../../assets/poppins/pxiEyp8kv8JHgFVrJJfecg.woff2": {
+    "file": "veratag-admin-ui-pxiEyp8kv8JHgFVrJJfecg.woff2",
+    "src": "../../../assets/poppins/pxiEyp8kv8JHgFVrJJfecg.woff2"
+  },
+  "../../../assets/poppins/pxiEyp8kv8JHgFVrJJnecmNE.woff2": {
+    "file": "veratag-admin-ui-pxiEyp8kv8JHgFVrJJnecmNE.woff2",
+    "src": "../../../assets/poppins/pxiEyp8kv8JHgFVrJJnecmNE.woff2"
+  },
+  "index.html": {
+    "file": "veratag-admin-ui.js",
+    "name": "index",
+    "src": "index.html",
+    "isEntry": true,
+    "css": [
+      "veratag-admin-ui.css"
+    ],
+    "assets": [
+      "veratag-admin-ui-pxiEyp8kv8JHgFVrJJbecmNE.woff2",
+      "veratag-admin-ui-pxiEyp8kv8JHgFVrJJnecmNE.woff2",
+      "veratag-admin-ui-pxiEyp8kv8JHgFVrJJfecg.woff2",
+      "veratag-admin-ui-pxiByp8kv8JHgFVrLGT9Z11lFc-K.woff2",
+      "veratag-admin-ui-pxiByp8kv8JHgFVrLGT9Z1JlFc-K.woff2",
+      "veratag-admin-ui-pxiByp8kv8JHgFVrLGT9Z1xlFQ.woff2",
+      "veratag-admin-ui-pxiByp8kv8JHgFVrLEj6Z11lFc-K.woff2",
+      "veratag-admin-ui-pxiByp8kv8JHgFVrLEj6Z1JlFc-K.woff2",
+      "veratag-admin-ui-pxiByp8kv8JHgFVrLEj6Z1xlFQ.woff2",
+      "veratag-admin-ui-flag-sprite.png",
+      "veratag-admin-ui-vera-tag-mark.svg"
+    ]
+  }
+}

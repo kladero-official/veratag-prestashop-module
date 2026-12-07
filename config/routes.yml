@@ -1,0 +1,57 @@
+# Copyright since 2026 Kladero GmbH
+#
+# NOTICE OF LICENSE
+#
+# Licensed under the Academic Free License version 3.0
+#
+# This source file is subject to the Academic Free License version 3.0
+# that is bundled with this package in the file LICENSE.
+# It is also available through the world-wide-web at this URL:
+# https://opensource.org/licenses/AFL-3.0
+#
+# @author    Kladero GmbH
+# @copyright Since 2026 Kladero GmbH
+# @license   https://opensource.org/licenses/AFL-3.0 Academic Free License version 3.0
+veratag_general:
+  path: /veratag/general
+  methods: [GET]
+  defaults:
+    _controller: 'VeraTag\PrestaShop\Host\AdminController::page'
+    page: general
+    _legacy_controller: AdminVeratagGeneral
+    _legacy_link: AdminVeratagGeneral
+
+veratag_content:
+  path: /veratag/content
+  methods: [GET]
+  defaults:
+    _controller: 'VeraTag\PrestaShop\Host\AdminController::page'
+    page: disclosures
+    _legacy_controller: AdminVeratagContent
+    _legacy_link: AdminVeratagContent
+
+veratag_synchronization:
+  path: /veratag/synchronization
+  methods: [GET]
+  defaults:
+    _controller: 'VeraTag\PrestaShop\Host\AdminController::page'
+    page: synchronization
+    _legacy_controller: AdminVeratagSynchronization
+    _legacy_link: AdminVeratagSynchronization
+
+veratag_settings:
+  path: /veratag/settings
+  methods: [GET]
+  defaults:
+    _controller: 'VeraTag\PrestaShop\Host\AdminController::page'
+    page: settings
+    _legacy_controller: AdminVeratagSettings
+    _legacy_link: AdminVeratagSettings
+
+veratag_api:
+  path: /veratag/api/{relativePath}
+  defaults:
+    _controller: 'VeraTag\PrestaShop\Host\AdminApiController::dispatch'
+    _legacy_controller: AdminVeratagSettings
+  requirements:
+    relativePath: '.+'

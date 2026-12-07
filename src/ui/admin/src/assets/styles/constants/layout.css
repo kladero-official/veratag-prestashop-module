@@ -1,0 +1,32 @@
+/**
+ * Copyright since 2026 Kladero GmbH
+ *
+ * NOTICE OF LICENSE
+ *
+ * Licensed under the Academic Free License version 3.0
+ *
+ * This source file is subject to the Academic Free License version 3.0
+ * that is bundled with this package in the file LICENSE.
+ * It is also available through the world-wide-web at this URL:
+ * https://opensource.org/licenses/AFL-3.0
+ *
+ * @author    Kladero GmbH
+ * @copyright Since 2026 Kladero GmbH
+ * @license   https://opensource.org/licenses/AFL-3.0 Academic Free License version 3.0
+ */
+#veratag-admin-root,
+.veratag-popover__anim,
+.veratag-dialog-portal {
+  /* Motion duration scale */
+  --veratag-transition-duration-fast: 0.2s;
+
+  --veratag-admin-page-layout-max-width: 1000px;
+
+  --veratag-panel-border-radius: 14px;
+  --veratag-panel-box-shadow: 0 8px 24px rgba(15, 23, 42, 0.04);
+  --veratag-panel-padding: 16px;
+
+  /* Shared corner radius scale for controls and panels. */
+  --veratag-radius-md: 4px;
+  --veratag-radius-full: 9999px;
+}
