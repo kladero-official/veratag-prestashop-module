@@ -96,7 +96,7 @@ In a multistore installation, every connected shop needs its own origin (scheme,
 
 ### 1. Install the module
 
-1. Download `veratag-prestashop-module-1.0.0.zip` from the [GitHub releases page](https://github.com/kladero/veratag-prestashop-module/releases).
+1. Download `veratag-prestashop-module-1.0.0.zip` from the [GitHub releases page](https://github.com/kladero-official/veratag-prestashop-module/releases).
 2. In the Back Office, open **Modules → Module Manager → Upload a module** and upload the ZIP.
 3. Select **Configure**.
 
@@ -427,7 +427,7 @@ The admin UI includes a compatibility check against the vera[tag] backend. When 
 
 ## Contributing and reporting issues
 
-Source transparency is an important part of vera[tag]. You can inspect the implementation, reproduce the release build, and use this repository to discuss code-level issues or potential improvements. Please [open an issue](https://github.com/kladero/veratag-prestashop-module/issues) for bug reports. See [`docs/CHANGELOG.md`](docs/CHANGELOG.md) for release notes.
+Source transparency is an important part of vera[tag]. You can inspect the implementation, reproduce the release build, and use this repository to discuss code-level issues or potential improvements. Please [open an issue](https://github.com/kladero-official/veratag-prestashop-module/issues) for bug reports. See [`docs/CHANGELOG.md`](docs/CHANGELOG.md) for release notes.
 
 For a useful report, include your PrestaShop and PHP versions, the vera[tag] module version, the affected Back Office page or feature, and steps to reproduce the problem. **Redact all credentials and personal data.**
 

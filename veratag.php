@@ -44,7 +44,7 @@ final class Veratag extends Module
         $this->ps_versions_compliancy = ['min' => '9.2.0', 'max' => '9.2.0'];
         parent::__construct();
         $this->displayName = 'vera[tag]';
-        $this->description = $this->trans('Synchronize and serve language-aware content disclosures.', [], 'Modules.Veratag.Admin');
+        $this->description = $this->trans('Language-aware AI content disclosures, synchronized with the vera[tag] platform.', [], 'Modules.Veratag.Admin');
         $this->tabs = [
             ['class_name' => 'AdminVeratag','route_name' => 'veratag_general', 'name' => 'vera[tag]','parent_class_name' => 'IMPROVE','icon' => 'verified','visible' => true,'wording' => 'vera[tag]','wording_domain' => 'Modules.Veratag.Admin'],
             ['class_name' => 'AdminVeratagGeneral','route_name' => 'veratag_general','name' => 'General','parent_class_name' => 'AdminVeratag','visible' => true,'wording' => 'General','wording_domain' => 'Modules.Veratag.Admin'],
